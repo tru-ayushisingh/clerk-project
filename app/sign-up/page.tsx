@@ -46,7 +46,7 @@ export default function SignUp() {
 
       await signUp.prepareEmailAddressVerification({ strategy: "email_code" });
 
-      setPendingVerification(true);
+      setPendingVerification(true); 
     } catch (err: any) {
       console.error(JSON.stringify(err, null, 2));
       setError(err.errors[0].message);
@@ -151,7 +151,7 @@ export default function SignUp() {
                 Verify Email
               </Button>
             </form>
-          )}
+          )} 
         </CardContent>
         <CardFooter className="justify-center">
           <p className="text-sm text-muted-foreground">
